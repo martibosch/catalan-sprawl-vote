@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:georss="http://www.georss.org/georss"  xmlns:inspire_dls = "http://inspire.ec.europa.eu/schemas/inspire_dls/1.0" xml:lang="en">
+    <!-- feed title -->
+    <title>Download service of Building. Territorial Office 08 - Barcelona</title>
+    <!-- feed subtitle -->
+    <subtitle>INSPIRE Buildings. Spanish Directorate General for Cadastre</subtitle>
+    <!-- link to download service ISO 19139 metadata  -->
+    <link href="http://www.catastro.hacienda.gob.es/INSPIRE/Building/ES.SDGC.BU.DownloadServ.MD.xml" rel="describedby" type="application/vnd.iso.19139+xml"/>
+    <!-- self-referencing link to this feed -->
+    <link href="http://www.catastro.hacienda.gob.es/INSPIRE/Building/08/ES.SDGC.BU.atom_08.xml" rel="self" type="application/atom+xml" hreflang="en" title="This document"/>
+    <link href="http://www.catastro.hacienda.gob.es/" rel="alternate" type="text/html" hreflang="en" title="Cadastral web page"/>
+    <!-- identifier -->
+    <id>http://www.catastro.hacienda.gob.es/INSPIRE/Building/08/ES.SDGC.BU.atom_08.xml</id>
+    <!-- rights, access restrictions -->
+    <rights>This service can be used free of charge in every instance,  as long as that the D. G. of the Cadastre (Ministry of Finance)  is mentioned as author and owner of the information</rights>
+    <!-- date/time of last update of feed-->
+    <updated>2026-08-21T00:00:00Z</updated>
+    <!-- author info -->
+    <author>
+        <name>productosyservicios</name>
+        <email>productosyservicios@catastro.hacienda.gob.es</email>
+    </author>
+    <!-- pre-defined dataset -->
+<entry>
+		<!-- title for pre-defined dataset -->
+		<title> 08001-ABRERA buildings</title>
+		<!-- Spatial Dataset Unique Resourse Identifier for this dataset-->
+		<inspire_dls:spatial_dataset_identifier_code>BU</inspire_dls:spatial_dataset_identifier_code>
+		<inspire_dls:spatial_dataset_identifier_namespace>SDGC</inspire_dls:spatial_dataset_identifier_namespace>
+		<content type="xhtml" xml:lang="en">
+		  <div xmlns="http://www.w3.org/1999/xhtml">
+		  </div>
+		</content>
+        <link rel="enclosure" href="https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08001-ABRERA/A.ES.SDGC.BU.08001.zip" type="application/atom+xml" hreflang="en" />
+        <!-- identifier for pre-defined dataset -->
+        <id>https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08001-ABRERA/A.ES.SDGC.BU.08001.zip</id>
+        <!-- rights, access info for pre-defined dataset -->
+        <rights>This service can be used free of charge in every instance,  as long as that the D. G. of the Cadastre (Ministry of Finance)  is mentioned as author and owner of the information</rights>
+        <!-- last date/time pre-defined dataset was updated -->
+        <updated>2026-08-21T00:00:00Z</updated>
+        <!-- optional GeoRSS-Simple bounding box of the pre-defined dataset. Must be lat lon -->
+        <georss:polygon>41.49491008748271 1.8626930856981512 41.49491008748271 1.9484048041773987 41.53681609005559 1.9484048041773987 41.53681609005559 1.8626930856981512 41.49491008748271 1.8626930856981512</georss:polygon>
+        <!-- INSPIRE Spatial Object Types contained in the pre-defined dataset -->
+        <category term="http://www.opengis.net/def/crs/EPSG/0/25831"  label="ETRS89"/>
+    </entry>
+<entry>
+		<!-- title for pre-defined dataset -->
+		<title> 08900-BARCELONA buildings</title>
+		<!-- Spatial Dataset Unique Resourse Identifier for this dataset-->
+		<inspire_dls:spatial_dataset_identifier_code>BU</inspire_dls:spatial_dataset_identifier_code>
+		<inspire_dls:spatial_dataset_identifier_namespace>SDGC</inspire_dls:spatial_dataset_identifier_namespace>
+		<content type="xhtml" xml:lang="en">
+		  <div xmlns="http://www.w3.org/1999/xhtml">
+		  </div>
+		</content>
+        <link rel="enclosure" href="https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08900-BARCELONA/A.ES.SDGC.BU.08900.zip" type="application/atom+xml" hreflang="en" />
+        <!-- identifier for pre-defined dataset -->
+        <id>https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08900-BARCELONA/A.ES.SDGC.BU.08900.zip</id>
+        <!-- rights, access info for pre-defined dataset -->
+        <rights>This service can be used free of charge in every instance,  as long as that the D. G. of the Cadastre (Ministry of Finance)  is mentioned as author and owner of the information</rights>
+        <!-- last date/time pre-defined dataset was updated -->
+        <updated>2026-08-21T00:00:00Z</updated>
+        <!-- optional GeoRSS-Simple bounding box of the pre-defined dataset. Must be lat lon -->
+        <georss:polygon>41.31613226933086 2.0565789360252387 41.31613226933086 2.226934352469556 41.46853574606982 2.226934352469556 41.46853574606982 2.0565789360252387 41.31613226933086 2.0565789360252387</georss:polygon>
+        <!-- INSPIRE Spatial Object Types contained in the pre-defined dataset -->
+        <category term="http://www.opengis.net/def/crs/EPSG/0/25831"  label="ETRS89"/>
+    </entry>
+<entry>
+		<!-- title for pre-defined dataset -->
+		<title> 08215-SANT JAUME DE FRONTANYA buildings</title>
+		<!-- Spatial Dataset Unique Resourse Identifier for this dataset-->
+		<inspire_dls:spatial_dataset_identifier_code>BU</inspire_dls:spatial_dataset_identifier_code>
+		<inspire_dls:spatial_dataset_identifier_namespace>SDGC</inspire_dls:spatial_dataset_identifier_namespace>
+		<content type="xhtml" xml:lang="en">
+		  <div xmlns="http://www.w3.org/1999/xhtml">
+		  </div>
+		</content>
+        <link rel="enclosure" href="https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08215-SANT JAUME DE FRONTANYA/A.ES.SDGC.BU.08215.zip" type="application/atom+xml" hreflang="en" />
+        <!-- identifier for pre-defined dataset -->
+        <id>https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08215-SANT JAUME DE FRONTANYA/A.ES.SDGC.BU.08215.zip</id>
+        <!-- rights, access info for pre-defined dataset -->
+        <rights>This service can be used free of charge in every instance,  as long as that the D. G. of the Cadastre (Ministry of Finance)  is mentioned as author and owner of the information</rights>
+        <!-- last date/time pre-defined dataset was updated -->
+        <updated>2026-08-21T00:00:00Z</updated>
+        <!-- optional GeoRSS-Simple bounding box of the pre-defined dataset. Must be lat lon -->
+        <georss:polygon>42.17050492685385 2.0049129418047835 42.17050492685385 2.0545926659990306 42.205517256555346 2.0545926659990306 42.205517256555346 2.0049129418047835 42.17050492685385 2.0049129418047835</georss:polygon>
+        <!-- INSPIRE Spatial Object Types contained in the pre-defined dataset -->
+        <category term="http://www.opengis.net/def/crs/EPSG/0/25831"  label="ETRS89"/>
+    </entry>
+</feed>

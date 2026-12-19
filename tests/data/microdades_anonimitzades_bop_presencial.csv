@@ -1,0 +1,57 @@
+PONDERA;ORDRE;BOP_NUM;ANY;MES;EDAT;LLOC_NAIX;RELACIO_HABITATGE;INT_PARLAMENT_VOT_R;REC_PARLAMENT_VOT_CENS_R;INT_CONGRES_VOT_R;REC_CONGRES_VOT_CENS_R
+,5182530476;4001;Feb 15 -774;2015;2;79;Catalunya; ;CiU;No va votar;CiU;No va votar
+,5182530476;4002;Feb 15 -774;2015;2;64;Catalunya; ;PP;No va votar;PP;No va votar
+,5182530476;4003;Feb 15 -774;2015;2;64;Catalunya; ;No ho sap;No ho sap;No ho sap;ERC
+,5182530476;4004;Feb 15 -774;2015;2;43;Catalunya; ;Ciutadans/Ciudadanos;PSC/PSOE;No ho sap;Altres blanc
+1,8650318387;6001;Juny 15 -795;2015;6;27;Catalunya; ;CUP;ERC;CUP;No va votar
+1,8650318387;6002;Juny 15 -795;2015;6;19;Catalunya; ;ERC;No va votar;No ho sap;No va votar
+1,8650318387;6003;Juny 15 -795;2015;6;48;Catalunya; ;No ho sap;CiU;ICV-EUiA;ICV-EUiA
+1,8650318387;6004;Juny 15 -795;2015;6;55;Resta del món; ;ICV-EUiA;PSC/PSOE;ICV-EUiA;PSC-PSOE
+,5182530476;8001;Oct. 15 -804;2015;10;40;Altres comunitats autònomes; ;PP;No va votar;PP;No va votar
+,5182530476;8002;Oct. 15 -804;2015;10;19;Catalunya; ;Junts pel Sí;Junts pel Sí;No votaria;No va votar
+,5182530476;8003;Oct. 15 -804;2015;10;24;Resta del món; ;Altres blanc;No contesta;No contesta;No contesta
+,5182530476;8004;Oct. 15 -804;2015;10;27;Catalunya; ;CUP;CUP;CUP;ERC
+1;23339;Març 19 -919;2019;3;62;Catalunya; ;No contesta;Junts per Catalunya;Democràcia i Llibertat;ERC
+1;23340;Març 19 -919;2019;3;76;Altres comunitats autònomes; ;No ho sap;No ho sap;No ho sap;No ho sap
+1;23341;Març 19 -919;2019;3;83;Catalunya; ;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;23342;Març 19 -919;2019;3;42;Catalunya; ;ERC;ERC;ERC;Sumar - En Comú Podem
+1;24839;Juliol 19 -942;2019;6;25;Altres comunitats autònomes; ;Comuns;No va votar;Altres blanc;Sumar - En Comú Podem
+1;24840;Juliol 19 -942;2019;6;64;Catalunya; ;ERC;ERC;ERC;ERC
+1;24841;Juliol 19 -942;2019;6;21;Catalunya; ;No contesta;No va votar;En Comú Podem Sumar;No va votar
+1;24842;Juliol 19 -942;2019;6;76;Catalunya; ;Junts per Catalunya;Junts per Catalunya;Junts per Catalunya;Junts per Catalunya
+1;26339;Nov. 19 -954;2019;11;35;Altres comunitats autònomes; ;Comuns;Comuns Sumar;En Comú Podem Sumar;Sumar - En Comú Podem
+1;26340;Nov. 19 -954;2019;11;38;Catalunya; ;Ciutadans/Ciudadanos;C's;No votaria;C's
+1;26341;Nov. 19 -954;2019;11;26;Catalunya; ;ERC;ERC;ERC;ERC
+1;26342;Nov. 19 -954;2019;11;22;Resta del món; ;Comuns;No ho sap;En Comú Podem Sumar;Sumar - En Comú Podem
+1;45839;Feb. 24 - 1082;2024;2;63;Catalunya; ;Altres blanc;No va votar;No votaria;No va votar
+1;45840;Feb. 24 - 1082;2024;2;81;Altres comunitats autònomes; ;No votaria;No va votar;No votaria;No va votar
+1;45841;Feb. 24 - 1082;2024;2;61;Altres comunitats autònomes; ;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;45842;Feb. 24 - 1082;2024;2;81;Altres comunitats autònomes; ;PSC;PSC/PSOE;No ho sap;PSC-PSOE
+1;47839;Juliol 24 - 1101;2024;6;19;Catalunya; ;Junts per Catalunya;No ho sap; ; 
+1;47840;Juliol 24 - 1101;2024;6;59;Catalunya; ;Comuns;Comuns Sumar; ; 
+1;47841;Juliol 24 - 1101;2024;6;68;Catalunya; ;Altres blanc;Altres blanc; ; 
+1;47842;Juliol 24 - 1101;2024;6;51;Altres comunitats autònomes; ;Altres blanc;PSC/PSOE; ; 
+1;49839;Oct. 24 -  1112;2024;10;29;Catalunya; ;CUP;CUP;CUP;CUP
+1;49840;Oct. 24 -  1112;2024;10;64;Altres comunitats autònomes; ;Junts per Catalunya;Junts per Catalunya;Junts per Catalunya;Junts per Catalunya
+1;49841;Oct. 24 -  1112;2024;10;73;Catalunya; ;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;49842;Oct. 24 -  1112;2024;10;28;Catalunya; ;Altres blanc;No ho sap;No contesta;No contesta
+1;51839;Feb. 25 - 1119;2025;2;25;Fora d'Espanya;És propietari/ària, pagant hipoteca;ERC;PSC/PSOE;ERC;PSC-PSOE
+1;51840;Feb. 25 - 1119;2025;2;44;Fora d'Espanya;És llogater/a;VOX;No va votar;VOX;No va votar
+1;51841;Feb. 25 - 1119;2025;2;44;Catalunya;És propietari/ària, amb l’habitatge ja pagat;VOX;VOX;VOX;VOX
+1;51842;Feb. 25 - 1119;2025;2;50;Catalunya;És propietari/ària, pagant hipoteca;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;53839;Juny 25 - 1142;2025;5;41;Catalunya;És propietari/ària, pagant hipoteca;VOX;Junts per Catalunya;VOX;Junts per Catalunya
+1;53840;Juny 25 - 1142;2025;5;88;Altres comunitats autònomes;És propietari/ària, amb l’habitatge ja pagat;PP;PP;PP;PP
+1;53841;Juny 25 - 1142;2025;5;42;Catalunya;És propietari/ària, pagant hipoteca;Aliança Catalana;No va votar;Nul;No va votar
+1;53842;Juny 25 - 1142;2025;5;69;Altres comunitats autònomes;És propietari/ària, amb l’habitatge ja pagat;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;55839;Oct. 25 - 1145;2025;10;37;Catalunya;És propietari/ària, amb l’habitatge ja pagat;ERC;ERC;ERC;ERC
+1;55840;Oct. 25 - 1145;2025;10;19;Catalunya;Viu en un habitatge propietat dels seus pares (o altres familiars o amics);Altres blanc;No va votar;Nul;No va votar
+1;55841;Oct. 25 - 1145;2025;10;37;Catalunya;És propietari/ària, pagant hipoteca;PSC;No va votar;En Comú Podem Sumar;PSC-PSOE
+1;55842;Oct. 25 - 1145;2025;10;83;Altres comunitats autònomes;És propietari/ària, amb l’habitatge ja pagat;PSC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;57839;Juny 26 - 1167;2026;5;26;Altres comunitats autònomes;És llogater/a;Nul;No va votar;Nul;No contesta
+1;57840;Juny 26 - 1167;2026;5;41;Catalunya;És propietari/ària, pagant hipoteca;ERC;ERC;ERC;ERC
+1;57841;Juny 26 - 1167;2026;5;75;Catalunya;És propietari/ària, amb l’habitatge ja pagat;ERC;PSC/PSOE;PSC-PSOE;PSC-PSOE
+1;57842;Juny 26 - 1167;2026;5;65;Fora d'Espanya;És llogater/a;No contesta;No contesta;No contesta;No contesta
+1;59839;Set 26 - 1169;2026;9;76;Altres comunitats autònomes;És propietari/ària, amb l’habitatge ja pagat;PP;PP;PP;PP
+1;59840;Set 26 - 1169;2026;9;30;Catalunya;Viu en un habitatge propietat dels seus pares (o altres familiars o amics);No contesta;No contesta;No contesta;No contesta
+1;59841;Set 26 - 1169;2026;9;58;Fora d'Espanya;És llogater/a;Aliança Catalana;VOX;VOX;VOX
+1;59842;Set 26 - 1169;2026;9;43;Fora d'Espanya;És llogater/a;PSC;No va votar;PSC-PSOE;No va votar

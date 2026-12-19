@@ -1,0 +1,118 @@
+election_id,candidatura_sigles,candidatura_denominacio,party
+G20151,EN COMÚ,En Comú Podem,comuns
+G20151,ERC-Cat Sí,Esquerra Republicana de Catalunya-Catalunya Sí,erc
+G20151,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+G20151,DL,Democràcia i Llibertat. Convergència.Demòcrates.Reagrupament,junts
+G20151,C's,Ciutadans-Partido de la Ciudadanía,cs
+G20151,PP,Partit Popular,pp
+G20151,unio.cat,Unió Democràtica de Catalunya,cat_right_other
+G20151,PACMA,Partit Animalista contra el Maltractament Animal,other
+G20151,RECORTES CERO,Recortes Cero,other
+G20151,UPyD,Unión Progreso y Democracia,other
+G20151,PCPC,Partit Comunista del Poble de Catalunya,other
+G20151,VOX,Vox,vox
+G20161,ECP,En Comú Podem-Guanyem el Canvi,comuns
+G20161,ERC-Cat Sí,Esquerra Republicana de Catalunya-Catalunya Sí,erc
+G20161,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+G20161,CDC,Convergència Democràtica de Catalunya,junts
+G20161,PP,Partit Popular,pp
+G20161,C's,Ciutadans-Partido de la Ciudadanía,cs
+G20161,PACMA,Partit Animalista contra el Maltractament Animal,other
+G20161,RECORTES 0-GV,Recortes Cero - Grupo Verde,other
+G20161,PCPC,Partit Comunista del Poble de Catalunya,other
+G20161,PxC,Plataforma per Catalunya,pxc
+G20161,VOX,Vox,vox
+G20191,ERC-SOBIRAN,ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES,erc
+G20191,PSC,PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE),psc
+G20191,ECP-GUANYEM,EN COMÚ PODEM - GUANYEM EL CANVI,comuns
+G20191,JxCAT-JUNTS,JUNTS PER CATALUNYA-JUNTS,junts
+G20191,Cs,CIUTADANS-PARTIDO DE LA CIUDADANÍA,cs
+G20191,PP,PARTIDO POPULAR/PARTIT POPULAR,pp
+G20191,VOX,VOX,vox
+G20191,FRONT REPUB,POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU,other
+G20191,PACMA,PARTIT ANIMALISTA CONTRA EL MALTRACTAMENT ANIMAL,other
+G20191,RECORTES CE,RECORTES CERO-GRUPO VERDE,other
+G20191,CNV,CONVERGENTS,cat_right_other
+G20192,ERC-SOBIRANISTES,ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES,erc
+G20192,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+G20192,ECP-GUANYEM,En Comú Podem-Guanyem el Canvi,comuns
+G20192,JxCAT-JUNTS,JUNTS PER CATALUNYA,junts
+G20192,PP,PARTIT POPULAR /PARTIDO POPULAR,pp
+G20192,CUP-PR,CANDIDATURA D'UNITAT POPULAR-PER LA RUPTURA,cup
+G20192,VOX,VOX,vox
+G20192,CS,CIUTADANS-PARTIDO DE LA CIUDADANIA,cs
+G20192,PACMA,Partit Animalista contra el Maltractament Animal,other
+G20192,MÁS PAÍS,MÁS PAÍS,other
+G20192,RECORTES CERO-GV,RECORTES CERO-GRUPO VERDE,other
+G20231,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+G20231,SUMAR - ECP,Sumar - En Comú Podem,comuns
+G20231,PP,Partit Popular / Partido Popular,pp
+G20231,ERC,Esquerra Republicana de Catalunya,erc
+G20231,JxCAT - JUNTS,Junts Per Catalunya - Junts,junts
+G20231,VOX,Vox,vox
+G20231,CUP-PR,Candidatura d'Unitat Popular-Per la Ruptura,cup
+G20231,PACMA,Partit Animalista amb el Medi Ambient,other
+G20231,PDeCAT-E-CiU,Partit Demòcrata Europeu Català-Espai CIU,cat_right_other
+G20231,FO,Frente Obrero,other
+G20231,PCTC,Partit Comunista dels Treballadors de Catalunya,other
+G20231,RECORTES CERO,Recortes Cero,other
+A20151,JxSí,Junts pel Sí,jxsi
+A20151,C's,Ciutadans-Partido de la Ciudadanía,cs
+A20151,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+A20151,CatSíqueesPot,Catalunya Sí que es Pot,comuns
+A20151,PP,Partit Popular,pp
+A20151,CUP,Candidatura d'Unitat Popular,cup
+A20151,unio.cat,Unió Democràtica de Catalunya,cat_right_other
+A20151,PACMA,Partit Animalista contra el Maltractament Animal,other
+A20151,RECORTES 0-EV,Recortes Cero - Els Verds,other
+A20171,C's,Ciutadans-Partido de la Ciudadanía,cs
+A20171,JUNTSxCAT,Junts per Catalunya,junts
+A20171,ERC-Cat Sí,Esquerra Republicana de Catalunya-Catalunya Sí,erc
+A20171,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+A20171,CatComú-Podem,Catalunya en Comú-Podem,comuns
+A20171,CUP,Candidatura d'Unitat Popular,cup
+A20171,PP,Partit Popular,pp
+A20171,PACMA,Partit Animalista contra el Maltractament Animal,other
+A20171,RECORTES 0-EV,Recortes Cero - Els Verds,other
+A20211,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+A20211,ERC,Esquerra Republicana de Catalunya,erc
+A20211,JxCat,Junts per Catalunya,junts
+A20211,VOX,Vox,vox
+A20211,ECP-PEC,En Comú Podem-Podem en Comú,comuns
+A20211,CUP-G,Canditatura d'Unitat Popular-Un Nou Cicle per Guanyar,cup
+A20211,Cs,Ciutadans-Partido de la Ciudadanía,cs
+A20211,PP,Partit Popular,pp
+A20211,PDeCAT,Partit Demòcrata Europeu Català,cat_right_other
+A20211,RECORTES CERO-GV-M,Recortes Cero-Grup Verd-Municipalistes,other
+A20211,MPIC,Moviment Primàries per la Independència de Catalunya,other
+A20211,FNC,Front Nacional de Catalunya,other
+A20211,PNC,Partit Nacionalista de Catalunya,cat_right_other
+A20211,PCTC,Partit Comunista dels Treballadors de Catalunya,other
+A20241,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+A20241,CAT-JUNTS+,Junts + Carles Puigdemont per Catalunya-Junts+,junts
+A20241,ERC,Esquerra Republicana de Catalunya,erc
+A20241,PP,Partit Popular / Partido Popular,pp
+A20241,VOX,Vox,vox
+A20241,COMUNS SUMAR,Comuns Sumar,comuns
+A20241,CUP - DT,Candidatura d'Unitat Popular - Defensem la Terra,cup
+A20241,ALIANÇA.CAT,Aliança Catalana,ac
+A20241,PACMA,Partit Animalista amb el Medi Ambient,other
+A20241,Cs,Ciutadans-Partido de la Ciudadanía,cs
+A20241,ALHORA,Alhora,other
+A20241,FO,Frente Obrero,other
+A20241,PCTC,Partit Comunista dels Treballadors de Catalunya,other
+A20241,RECORTES CERO,Recortes Cero,other
+A20241,CNV,Convergents,cat_right_other
+G20261,PSC,Partit dels Socialistes de Catalunya (PSC-PSOE),psc
+G20261,ERC,Esquerra Republicana de Catalunya,erc
+G20261,PP,Partido Popular,pp
+G20261,VOX,Vox,vox
+G20261,JxCat,Junts per Catalunya,junts
+G20261,COMUNS-FRONT AMPLI,Comuns - Front Ampli,comuns
+G20261,SALF,Se Acabó La Fiesta,salf
+G20261,ALHORA,Alhora,other
+G20261,FO,Frente Obrero,other
+G20261,D21,,other
+G20261,PACMA,Partido Animalista con el Medio Ambiente,other
+G20261,PCTC,Partit Comunista dels Treballadors de Catalunya,other
+G20261,CNV,Convergents,cat_right_other

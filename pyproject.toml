@@ -1,0 +1,99 @@
+[build-system]
+requires = ["uv_build>=0.9.4,<0.10.0"]
+build-backend = "uv_build"
+
+[project]
+name = "catalan-sprawl-vote"
+version = "0.1.0"
+description = "Did Catalan urbanizations turn right, or did right-wing voters move in? Section-level analysis of electoral change and built form in Catalonia."
+authors = [{name = "Martí Bosch", email = "marti.bosch@epfl.ch"}]
+readme = "README.md"
+license = {text = "GPL-3.0-only"}
+classifiers = [
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14"
+]
+requires-python = ">=3.10"
+
+[project.urls]
+repository = "https://github.com/martibosch/catalan-sprawl-vote"
+
+[tool.codespell]
+# ignore generated Jupyter notebook outputs while still checking notebook source
+ignore-multiline-regex = '"outputs":\s*\[(?s:.*?)\](?=,\s*"source":\s*\[)'
+# Catalan and Spanish proper names and words (CEO survey labels, dataset names),
+# political jargon, acronyms (Catastro buildings, INE) and authors (Berghauser Pont)
+ignore-words-list = "anual,bloc,blocs,bu,componentes,havent,ine,parlament,pares,pont,sigles"
+# curated tables of party names and raw data fixtures
+skip = "pixi.lock,references/*.csv,tests/data/*"
+
+[tool.mdformat]
+number = true
+
+[tool.pixi.dependencies]
+ipykernel = ">=7.1.0,<8"
+pre-commit = ">=4.4.0,<5"
+python = "==3.13"
+snakemake = ">=9.13.7,<10"
+geopandas = ">=1.1"
+pandas = ">=2.3"
+pyarrow = ">=26.0.1,<27"
+pooch = ">=1.9.0,<2"
+requests = ">=2.34.2,<3"
+papermill = ">=2.7.0,<3"
+pixi-kernel = ">=0.7.1,<0.8"
+matplotlib = ">=3.11.2,<4"
+networkx = ">=3.7,<4"
+pytest = ">=9.2.0,<10"
+statsmodels = ">=0.15.0,<0.16"
+altair = ">=6.3.0,<7"
+vl-convert-python = ">=1.8,<2.0.0a0"
+rangehttpserver = ">=1.4.0,<2"
+scipy = ">=1.16"
+
+[tool.pixi.pypi-dependencies]
+catalan_sprawl_vote = {path = ".", editable = true}
+
+# vector tiles of the map (not built for Windows)
+[tool.pixi.target]
+
+[tool.pixi.target.unix.dependencies]
+tippecanoe = ">=2.79.0,<3"
+
+# preview of the figures and map at http://127.0.0.1:8000/viz/
+[tool.pixi.tasks]
+serve-viz = "python -m http.server 8000 --bind 127.0.0.1"
+
+[tool.pixi.workspace]
+authors = ["Martí Bosch marti.bosch@epfl.ch>"]
+channels = ["conda-forge", "bioconda"]
+name = "catalan-sprawl-vote"
+platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
+version = "0.1.0"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.format]
+docstring-code-format = true
+
+[tool.ruff.lint]
+select = ["D", "E", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["catalan_sprawl_vote"]
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["D"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.uv.build-backend]
+module-name = "catalan_sprawl_vote"
+module-root = ""

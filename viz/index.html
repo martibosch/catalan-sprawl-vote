@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La Catalunya de les piscines: figures</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+    <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+    <link rel="stylesheet" href="viz.css" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f6f4;
+      }
+      .viz-root {
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #191919;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 16px 64px;
+      }
+      .viz-root h1 {
+        font-size: 22px;
+      }
+      .viz-root p {
+        line-height: 1.5;
+      }
+      .viz-root .note {
+        font-size: 13px;
+        color: #5c5c5c;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="viz-root">
+      <h1>La Catalunya de les piscines: previsualització de figures</h1>
+      <p class="note">
+        Serveix el repositori amb <code>pixi run serve-viz</code> i obre <code>/viz/</code>.
+      </p>
+
+      <figure class="viz"><div data-chart="cluster-hists"></div></figure>
+      <figure class="viz">
+        <img
+          src="../data/processed/viz/charts/cluster-maps.png"
+          alt="Mapa de cadascun dels sis tipus de barri a Catalunya i a l'àrea de Barcelona"
+        />
+      </figure>
+      <figure class="viz"><div data-chart="cluster-profiles"></div></figure>
+      <figure class="viz"><div data-chart="cluster-series"></div></figure>
+      <figure class="viz"><div data-chart="breakdown"></div></figure>
+
+      <figure class="viz">
+        <div id="map" class="map"></div>
+        <div id="map-legend" class="legend"></div>
+        <figcaption id="map-caption"></figcaption>
+      </figure>
+    </main>
+
+    <script src="viz.js" data-viz-dir="../data/processed/viz/"></script>
+  </body>
+</html>

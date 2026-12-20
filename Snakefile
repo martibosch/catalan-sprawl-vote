@@ -125,7 +125,6 @@ MORPHOLOGY_TABLES = [
     "clusters-s1",
     "clusters-series",
     "tenure-summary",
-    "ceo-tenure",
 ]
 
 # viz: streamlined charts (Vega-Lite), static 6-panel cluster map, and compact GeoJSON

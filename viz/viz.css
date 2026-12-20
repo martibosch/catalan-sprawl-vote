@@ -102,9 +102,13 @@ figure.viz .legend i {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 12px;
   color: #191919;
+  background: #ffffff;
   line-height: 1.4;
   padding: 10px 12px;
   border-radius: 6px;
+}
+.maplibregl-popup-content strong {
+  color: #191919;
 }
 .popup-head {
   display: flex;

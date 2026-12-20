@@ -195,7 +195,7 @@ if (mapEl) {
               `<div class="popup-meta">${meta.join(" · ")}</div>` +
               `<div class="popup-hero">` +
               `Dreta espanyola (${year0} → ${year1}): <strong>${signed(dr)} punts</strong>` +
-              `<span class="popup-sub">${fmt(p.spanish_right_v1)}% vot vàlid · PP ${fmt(p.pp_v1)}% · Vox ${fmt(p.vox_v1)}%</span>` +
+              `<span class="popup-sub">${year1}: ${fmt(p.spanish_right_v1)}% vot vàlid · PP ${fmt(p.pp_v1)}% · Vox ${fmt(p.vox_v1)}%</span>` +
               `</div>`,
           )
           .addTo(map);
